@@ -7,7 +7,7 @@ Follow below steps to download in install protractor locally.
 * `npm install -g protractor`
 * `webdriver-manager update`
 * `webdriver-manager start`
-### sample
+### example
 Open a new command line or terminal window and create a clean folder for testing.
 Protractor needs two files to run, a spec file and a configuration file.
 Let's start with a simple test that navigates to the todo list example in the AngularJS website and adds a new todo item to the list.<br />
