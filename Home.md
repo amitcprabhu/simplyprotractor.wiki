@@ -8,7 +8,12 @@ One who is interested to learn protractor
     </ul>
 </ul>
 <ul><li>Protractor</li>
-    <ul><li>introduction</li></ul>
+    <ul><li>introduction</li>
+        <li>setup</li>
+        <li>example</li>
+        <li>elements</li>
+        <li>locator</li>
+    </ul>
 </ul>
 <ul><li>Advance concept</li>
     <ul><li>Protractor with typescript</li>
